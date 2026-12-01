@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in Education at the University of California, Irvine, advised by [Dr. Mark Warschauer](http://markwarschauer.com/) and [Dr. Penelope Collins](https://sites.google.com/uci.edu/penelopecollins/home). My research agenda investigates how generative AI shapes multilingual learners’ access to and participation in their desired discourse communities.
+I am a Ph.D. student in Education at the University of California, Irvine, advised by [Dr. Mark Warschauer](http://markwarschauer.com/) and [Dr. Penelope Collins](https://sites.google.com/uci.edu/penelopecollins/home). I also work closely with [Dr. Jerry Won Lee](https://faculty.sites.uci.edu/jwl/) to explore the theoretical reconfigurations that emerge at the intersection of generative AI, sociolinguistics, and translanguaging. My research agenda investigates how generative AI shapes multilingual learners’ access to and participation in their desired discourse communities.
 
 I explore this broader question in two contexts. First, I study how multilingual learners interact with generative AI during authentic writing processes. Using process-tracing methods, I examine moment-to-moment interactions among writers, AI, texts, and other digital tools to understand how generative AI is reshaping writing practices.
 
